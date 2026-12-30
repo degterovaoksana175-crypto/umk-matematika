@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Карточки-тренажёр «Расстояния в пространстве: верно ли?»</title>
+<script>
+MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  @page { size: A4; margin: 13mm 13mm 15mm 15mm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 11pt; line-height: 1.2; color: #000; max-width: 182mm; margin: 0 auto; padding: 0; }
+  h1 { font-size: 14pt; text-align: center; margin: 0 0 3mm 0; text-transform: uppercase; }
+  h2 { font-size: 12.5pt; margin: 4mm 0 1.5mm 0; border-bottom: 1px solid #000; padding-bottom: 0.5mm; }
+  p { margin: 0 0 1.5mm 0; text-align: justify; }
+  .card { border: 1.5px solid #000; padding: 3.5mm; margin: 4mm 0; page-break-inside: avoid; break-inside: avoid; }
+  .card-number { font-weight: bold; font-size: 11.5pt; margin-bottom: 2mm; }
+  .card-question { font-size: 11pt; margin-bottom: 2mm; }
+  .card-options { font-size: 10.5pt; margin-bottom: 1.5mm; }
+  .card-options span { display: inline-block; margin-right: 6mm; }
+  .key-table { width: 100%; border-collapse: collapse; font-size: 10.5pt; margin-top: 2mm; }
+  .key-table th, .key-table td { border: 1px solid #000; padding: 1.5mm 2mm; vertical-align: top; }
+  .key-table th { background: #eee; text-align: center; }
+  .page-break { page-break-before: always; break-before: page; }
+  .no-print { text-align: center; margin: 4mm 0; font-size: 11pt; }
+  @media print { .no-print { display: none; } body { padding: 0; max-width: none; } }
+</style>
+</head>
+<body>
+
+<div class="no-print"><button onclick="window.print()">🖨 Печать</button></div>
+
+<h1>Карточки-тренажёр «Расстояния в пространстве: верно ли?»</h1>
+
+<p><strong>Инструкция.</strong> Прочитайте условие. Выберите один из трёх ответов: <strong>Да</strong> — утверждение верно; <strong>Нет</strong> — неверно; <strong>Недостаточно данных</strong> — возможны оба случая. Помните: расстояние измеряется по перпендикуляру.</p>
+
+<div class="card"><div class="card-number">Карточка 1</div><div class="card-question">Расстояние от точки до плоскости — это длина перпендикуляра, проведённого из этой точки к плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 2</div><div class="card-question">Расстояние от точки до плоскости — это длина любой наклонной, проведённой из этой точки к плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 3</div><div class="card-question">Перпендикуляр, проведённый из точки к плоскости, короче любой наклонной, проведённой из этой же точки к этой плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 4</div><div class="card-question">Все точки одной из двух параллельных плоскостей равноудалены от другой плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 5</div><div class="card-question">Расстояние между параллельными плоскостями можно найти как длину любого отрезка, соединяющего точки этих плоскостей.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 6</div><div class="card-question">Расстояние между параллельными плоскостями равно длине общего перпендикуляра к обеим плоскостям.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 7</div><div class="card-question">Расстояние между параллельными прямой и плоскостью зависит от выбора точки на прямой.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 8</div><div class="card-question">Если прямая лежит в плоскости, то расстояние между прямой и плоскостью равно 0.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 9</div><div class="card-question">Если прямая пересекает плоскость, то можно говорить о расстоянии между прямой и плоскостью как о расстоянии между параллельными объектами.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 10</div><div class="card-question">Наклонная 10 см образует с плоскостью угол \(30^\circ\). Расстояние от конца наклонной до плоскости равно 5 см.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 11</div><div class="card-question">Между двумя параллельными плоскостями заключён отрезок длиной 10 м, расстояние между плоскостями 8 м. Проекция отрезка на плоскость равна 6 м.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 12</div><div class="card-question">Прямая \(l\) параллельна плоскости \(\alpha\), расстояние между ними 5 см. Через \(l\) проведена плоскость \(\beta \parallel \alpha\). Расстояние между \(\alpha\) и \(\beta\) равно 5 см.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+
+<div class="page-break"></div>
+<h1>Ключ и пояснения (для преподавателя)</h1>
+<table class="key-table">
+<thead><tr><th>№</th><th>Ответ</th><th>Пояснение</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Да</strong></td><td>Это определение расстояния от точки до плоскости.</td></tr>
+<tr><td>2</td><td><strong>Нет</strong></td><td>Расстояние — длина перпендикуляра, а не любой наклонной; наклонная длиннее.</td></tr>
+<tr><td>3</td><td><strong>Да</strong></td><td>Перпендикуляр — катет, наклонная — гипотенуза; катет меньше гипотенузы.</td></tr>
+<tr><td>4</td><td><strong>Да</strong></td><td>Свойство параллельных плоскостей.</td></tr>
+<tr><td>5</td><td><strong>Нет</strong></td><td>Только длина общего перпендикуляра; для произвольного отрезка расстояние меньше или равно его длине.</td></tr>
+<tr><td>6</td><td><strong>Да</strong></td><td>Определение расстояния между параллельными плоскостями.</td></tr>
+<tr><td>7</td><td><strong>Нет</strong></td><td>Не зависит: все точки прямой \(l \parallel \alpha\) равноудалены от \(\alpha\).</td></tr>
+<tr><td>8</td><td><strong>Да</strong></td><td>Если прямая лежит в плоскости, расстояние равно 0.</td></tr>
+<tr><td>9</td><td><strong>Нет</strong></td><td>Понятие расстояния между прямой и плоскостью определено только для параллельных прямой и плоскости.</td></tr>
+<tr><td>10</td><td><strong>Да</strong></td><td>\(10 \cdot \sin 30^\circ = 5\) см.</td></tr>
+<tr><td>11</td><td><strong>Да</strong></td><td>\(\sqrt{10^2 - 8^2} = 6\) м.</td></tr>
+<tr><td>12</td><td><strong>Да</strong></td><td>Расстояние между \(\alpha\) и \(\beta\) равно расстоянию от любой точки \(l\) до \(\alpha\), то есть 5 см.</td></tr>
+</tbody>
+</table>
+<h2>Методические рекомендации</h2>
+<p><strong>Организация:</strong> карточки печатаются, ламинируются, разрезаются; работа в парах или фронтальный опрос с сигнальными карточками.</p>
+<p><strong>Время:</strong> 10–15 минут на все 12 карточек.</p>
+<p><strong>Типичные ошибки:</strong> карточка 2 — путают расстояние с длиной наклонной; карточка 5 — считают расстояние длиной любого отрезка; карточка 7 — думают, что расстояние зависит от выбора точки на прямой; карточка 9 — применяют понятие расстояния к пересекающимся прямой и плоскости.</p>
+</body>
+</html>

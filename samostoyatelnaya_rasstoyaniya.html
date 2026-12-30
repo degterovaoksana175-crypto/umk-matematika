@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Самостоятельная работа. Расстояние от точки до плоскости. Расстояние между параллельными плоскостями. Расстояние между параллельными прямой и плоскостью</title>
+<script>
+MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  @page { size: A4; margin: 13mm 13mm 15mm 15mm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 11pt; line-height: 1.2; color: #000; max-width: 182mm; margin: 0 auto; padding: 0; }
+  h1 { font-size: 14pt; text-align: center; margin: 0 0 3mm 0; text-transform: uppercase; }
+  h2 { font-size: 12.5pt; margin: 4mm 0 1.5mm 0; border-bottom: 1px solid #000; padding-bottom: 0.5mm; }
+  h3 { font-size: 11.5pt; margin: 3mm 0 1mm 0; }
+  p { margin: 0 0 1.5mm 0; text-align: justify; }
+  .task { margin-bottom: 3mm; page-break-inside: avoid; }
+  .task-title { font-weight: bold; }
+  .solution { margin-top: 1.5mm; padding: 1.5mm 3mm; background: #f5f5f5; font-size: 10.5pt; }
+  .answer { font-weight: bold; }
+  .criteria { width: 100%; border-collapse: collapse; font-size: 10.5pt; margin-top: 2mm; }
+  .criteria th, .criteria td { border: 1px solid #000; padding: 1.5mm 2mm; text-align: center; }
+  .criteria th { background: #eee; }
+  .note { border: 1px solid #000; padding: 2mm; margin: 2.5mm 0; background: #f9f9f9; font-size: 10.5pt; }
+  .page-break { page-break-before: always; break-before: page; }
+  .no-print { text-align: center; margin: 4mm 0; font-size: 11pt; }
+  @media print { .no-print { display: none; } body { padding: 0; max-width: none; } }
+</style>
+</head>
+<body>
+
+<div class="no-print"><button onclick="window.print()">🖨 Печать</button></div>
+
+<h1>Самостоятельная работа. Расстояния в пространстве</h1>
+<div class="note"><strong>Время выполнения:</strong> 45 минут. <strong>Форма:</strong> письменная работа в 2 вариантах. <strong>Структура:</strong> 10 задач, 5 уровней сложности (по 2 задачи на уровень).</div>
+
+<h2>Вариант 1</h2>
+<h3>Уровень 1 (базовый)</h3>
+<div class="task"><div class="task-title">Задача 1.</div><p>Из точки \(A\) к плоскости \(\alpha\) проведены перпендикуляр \(AH = 9\) см и наклонная \(AB = 15\) см. Найдите проекцию наклонной.</p></div>
+<div class="task"><div class="task-title">Задача 2.</div><p>Наклонная \(AB\) длиной 10 см образует с плоскостью угол \(30^\circ\). Найдите расстояние от точки \(A\) до плоскости.</p></div>
+<h3>Уровень 2 (применение свойств)</h3>
+<div class="task"><div class="task-title">Задача 3.</div><p>Расстояние между параллельными плоскостями \(\alpha\) и \(\beta\) равно 8 см. Точка \(A\) лежит в плоскости \(\alpha\). Найдите расстояние от точки \(A\) до плоскости \(\beta\).</p></div>
+<div class="task"><div class="task-title">Задача 4.</div><p>Между двумя параллельными плоскостями заключён отрезок длиной 10 м. Расстояние между плоскостями равно 8 м. Найдите проекцию отрезка на каждую плоскость.</p></div>
+<h3>Уровень 3 (прямая и плоскость)</h3>
+<div class="task"><div class="task-title">Задача 5.</div><p>Прямая \(l\) параллельна плоскости \(\alpha\). Расстояние от точки \(A \in l\) до плоскости \(\alpha\) равно 6 см. Найдите расстояние от другой точки \(B \in l\) до плоскости \(\alpha\).</p></div>
+<div class="task"><div class="task-title">Задача 6.</div><p>Прямая \(l\) параллельна плоскости \(\alpha\), расстояние между ними равно 5 см. Через прямую \(l\) проведена плоскость \(\beta \parallel \alpha\). Найдите расстояние между плоскостями \(\alpha\) и \(\beta\).</p></div>
+<h3>Уровень 4 (углы и две наклонные)</h3>
+<div class="task"><div class="task-title">Задача 7.</div><p>Наклонная \(AC\) длиной 24 см образует с плоскостью угол \(60^\circ\). Найдите расстояние от точки \(C\) до плоскости.</p></div>
+<div class="task"><div class="task-title">Задача 8.</div><p>Из точки \(A\) к плоскости \(\alpha\) проведены перпендикуляр \(AH = 12\) см и две наклонные \(AB\) и \(AC\). Проекции наклонных равны 5 см и 9 см. Найдите длины наклонных и сравните их.</p></div>
+<h3>Уровень 5 (повышенный)</h3>
+<div class="task"><div class="task-title">Задача 9.</div><p>В прямоугольном параллелепипеде \(ABCDA_1B_1C_1D_1\) измерения равны \(AB = 3\), \(AD = 4\), \(AA_1 = 12\). Найдите расстояние от точки \(A\) до плоскости \(A_1BD\).</p></div>
+<div class="task"><div class="task-title">Задача 10.</div><p>В кубе \(ABCDA_1B_1C_1D_1\) с ребром \(a\) найдите расстояние между плоскостями \(AB_1D_1\) и \(C_1BD\).</p></div>
+
+<h2>Вариант 2</h2>
+<h3>Уровень 1 (базовый)</h3>
+<div class="task"><div class="task-title">Задача 1.</div><p>Из точки \(M\) к плоскости \(\beta\) проведены перпендикуляр \(MO = 12\) см и наклонная \(MK = 20\) см. Найдите проекцию наклонной.</p></div>
+<div class="task"><div class="task-title">Задача 2.</div><p>Наклонная \(MC\) длиной 16 см образует с плоскостью угол \(30^\circ\). Найдите расстояние от точки \(M\) до плоскости.</p></div>
+<h3>Уровень 2 (применение свойств)</h3>
+<div class="task"><div class="task-title">Задача 3.</div><p>Расстояние между параллельными плоскостями \(\beta\) и \(\gamma\) равно 12 см. Точка \(M\) лежит в плоскости \(\beta\). Найдите расстояние от точки \(M\) до плоскости \(\gamma\).</p></div>
+<div class="task"><div class="task-title">Задача 4.</div><p>Между двумя параллельными плоскостями заключён отрезок длиной 13 м. Расстояние между плоскостями равно 12 м. Найдите проекцию отрезка на каждую плоскость.</p></div>
+<h3>Уровень 3 (прямая и плоскость)</h3>
+<div class="task"><div class="task-title">Задача 5.</div><p>Прямая \(m\) параллельна плоскости \(\beta\). Расстояние от точки \(K \in m\) до плоскости \(\beta\) равно 9 см. Найдите расстояние от другой точки \(N \in m\) до плоскости \(\beta\).</p></div>
+<div class="task"><div class="task-title">Задача 6.</div><p>Прямая \(m\) параллельна плоскости \(\beta\), расстояние между ними равно 7 см. Через прямую \(m\) проведена плоскость \(\gamma \parallel \beta\). Найдите расстояние между плоскостями \(\beta\) и \(\gamma\).</p></div>
+<h3>Уровень 4 (углы и две наклонные)</h3>
+<div class="task"><div class="task-title">Задача 7.</div><p>Наклонная \(MD\) длиной 18 см образует с плоскостью угол \(60^\circ\). Найдите расстояние от точки \(D\) до плоскости.</p></div>
+<div class="task"><div class="task-title">Задача 8.</div><p>Из точки \(M\) к плоскости \(\beta\) проведены перпендикуляр \(MO = 15\) см и две наклонные \(MK\) и \(ML\). Проекции наклонных равны 8 см и 20 см. Найдите длины наклонных и сравните их.</p></div>
+<h3>Уровень 5 (повышенный)</h3>
+<div class="task"><div class="task-title">Задача 9.</div><p>В прямоугольном параллелепипеде \(ABCDA_1B_1C_1D_1\) измерения равны \(AB = 6\), \(AD = 8\), \(AA_1 = 24\). Найдите расстояние от точки \(A\) до плоскости \(A_1BD\).</p></div>
+<div class="task"><div class="task-title">Задача 10.</div><p>В кубе \(ABCDA_1B_1C_1D_1\) с ребром \(a\) найдите расстояние между плоскостями \(AB_1C\) и \(A_1BD_1\).</p></div>
+
+<div class="page-break"></div>
+<h1>Эталоны решений и ответы (для преподавателя)</h1>
+<h2>Вариант 1</h2>
+<div class="task"><div class="task-title">Задача 1.</div><div class="solution">\(HB = 12\) см. <span class="answer">Ответ: 12 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 2.</div><div class="solution">\(AH = 5\) см. <span class="answer">Ответ: 5 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 3.</div><div class="solution">Расстояние от любой точки одной из параллельных плоскостей до другой равно расстоянию между плоскостями. <span class="answer">Ответ: 8 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 4.</div><div class="solution">\(\sqrt{10^2 - 8^2} = 6\) м. <span class="answer">Ответ: 6 м.</span></div></div>
+<div class="task"><div class="task-title">Задача 5.</div><div class="solution">Все точки прямой \(l \parallel \alpha\) равноудалены от \(\alpha\). <span class="answer">Ответ: 6 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 6.</div><div class="solution">Расстояние между \(\alpha\) и \(\beta\) равно расстоянию от любой точки \(l\) до \(\alpha\). <span class="answer">Ответ: 5 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 7.</div><div class="solution">\(CO = 12\sqrt{3}\) см. <span class="answer">Ответ: \(12\sqrt{3}\) см.</span></div></div>
+<div class="task"><div class="task-title">Задача 8.</div><div class="solution">\(AB = 13\) см; \(AC = 15\) см; \(AC > AB\). <span class="answer">Ответ: 13 см и 15 см; вторая наклонная больше.</span></div></div>
+<div class="task"><div class="task-title">Задача 9.</div><div class="solution">Объём тетраэдра \(V = 24\). \(S\) — по формуле Герона; \(h = \frac{3V}{S}\). <span class="answer">Ответ: \(h = \frac{72}{S_{A_1BD}}\).</span></div></div>
+<div class="task"><div class="task-title">Задача 10.</div><div class="solution">Плоскости параллельны; диагональ куба \(AC_1 = a\sqrt{3}\) делится ими на три равные части. <span class="answer">Ответ: \(\frac{a\sqrt{3}}{3}\).</span></div></div>
+
+<h2>Вариант 2</h2>
+<div class="task"><div class="task-title">Задача 1.</div><div class="solution">\(OK = 16\) см. <span class="answer">Ответ: 16 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 2.</div><div class="solution">\(MO = 8\) см. <span class="answer">Ответ: 8 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 3.</div><div class="solution">Расстояние от любой точки одной из параллельных плоскостей до другой равно расстоянию между плоскостями. <span class="answer">Ответ: 12 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 4.</div><div class="solution">\(\sqrt{13^2 - 12^2} = 5\) м. <span class="answer">Ответ: 5 м.</span></div></div>
+<div class="task"><div class="task-title">Задача 5.</div><div class="solution">Все точки прямой \(m \parallel \beta\) равноудалены от \(\beta\). <span class="answer">Ответ: 9 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 6.</div><div class="solution">Расстояние между \(\beta\) и \(\gamma\) равно расстоянию от любой точки \(m\) до \(\beta\). <span class="answer">Ответ: 7 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 7.</div><div class="solution">\(DO = 9\sqrt{3}\) см. <span class="answer">Ответ: \(9\sqrt{3}\) см.</span></div></div>
+<div class="task"><div class="task-title">Задача 8.</div><div class="solution">\(MK = 17\) см; \(ML = 25\) см; \(ML > MK\). <span class="answer">Ответ: 17 см и 25 см; вторая наклонная больше.</span></div></div>
+<div class="task"><div class="task-title">Задача 9.</div><div class="solution">Объём тетраэдра \(V = 192\). \(S\) — по формуле Герона; \(h = \frac{3V}{S}\). <span class="answer">Ответ: \(h = \frac{576}{S_{A_1BD}}\).</span></div></div>
+<div class="task"><div class="task-title">Задача 10.</div><div class="solution">Плоскости параллельны; диагональ куба \(BD_1 = a\sqrt{3}\) делится ими на три равные части. <span class="answer">Ответ: \(\frac{a\sqrt{3}}{3}\).</span></div></div>
+
+<h2>Критерии оценивания</h2>
+<table class="criteria"><thead><tr><th>Уровень</th><th>Задачи</th><th>Баллы</th></tr></thead><tbody>
+<tr><td>1</td><td>1–2</td><td>по 1</td></tr>
+<tr><td>2</td><td>3–4</td><td>по 1</td></tr>
+<tr><td>3</td><td>5–6</td><td>по 1</td></tr>
+<tr><td>4</td><td>7–8</td><td>по 1,5</td></tr>
+<tr><td>5</td><td>9–10</td><td>по 2</td></tr>
+</tbody></table>
+<table class="criteria"><thead><tr><th>Сумма баллов</th><th>Оценка</th></tr></thead><tbody>
+<tr><td>17–18</td><td>10 (отлично)</td></tr>
+<tr><td>13–16</td><td>8 (хорошо)</td></tr>
+<tr><td>9–12</td><td>6 (удовлетворительно)</td></tr>
+<tr><td>8 и менее</td><td>4 и ниже (неудовлетворительно)</td></tr>
+</tbody></table>
+
+</body>
+</html>

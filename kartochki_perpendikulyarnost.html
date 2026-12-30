@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Карточки-тренажёр «Перпендикулярна ли прямая плоскости?»</title>
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']]
+  },
+  svg: { fontCache: 'global' }
+};
+</script>
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm 20mm; }
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt; line-height: 1.35; color: #000;
+    max-width: 180mm; margin: 0 auto; padding: 10mm;
+  }
+  h1 { font-size: 16pt; text-align: center; margin: 0 0 4mm 0; text-transform: uppercase; }
+  h2 { font-size: 14pt; margin: 8mm 0 3mm 0; border-bottom: 1px solid #000; padding-bottom: 1mm; }
+  p { margin: 0 0 2.5mm 0; text-align: justify; }
+  .card {
+    border: 1.5px solid #000; padding: 5mm; margin: 6mm 0;
+    page-break-inside: avoid; break-inside: avoid;
+  }
+  .card-number { font-weight: bold; font-size: 12pt; margin-bottom: 3mm; }
+  .card-question { font-size: 11.5pt; margin-bottom: 3mm; }
+  .card-options { font-size: 11pt; margin-bottom: 2mm; }
+  .card-options span { display: inline-block; margin-right: 8mm; }
+  .key-table {
+    width: 100%; border-collapse: collapse; font-size: 11pt; margin-top: 3mm;
+  }
+  .key-table th, .key-table td {
+    border: 1px solid #000; padding: 2mm 3mm; vertical-align: top;
+  }
+  .key-table th { background: #eee; text-align: center; }
+  .page-break { page-break-before: always; break-before: page; }
+  .no-print { text-align: center; margin: 5mm 0; font-size: 11pt; }
+  @media print {
+    .no-print { display: none; }
+    body { padding: 0; max-width: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="no-print">
+  <button onclick="window.print()">🖨 Печать</button>
+  <p>Перед печатью включите «Фон и графика» в настройках печати.</p>
+</div>
+
+<h1>Карточки-тренажёр «Перпендикулярна ли прямая плоскости?»</h1>
+
+<p><strong>Инструкция.</strong> Прочитайте условие. Выберите один из трёх ответов: <strong>Да</strong> — прямая перпендикулярна плоскости; <strong>Нет</strong> — не перпендикулярна; <strong>Недостаточно данных</strong> — возможны оба случая. Помните: признак перпендикулярности (теорема 2) требует <strong>двух пересекающихся</strong> прямых плоскости.</p>
+
+<div class="card">
+  <div class="card-number">Карточка 1</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна двум пересекающимся прямым плоскости \(\alpha\), лежащим в \(\alpha\).</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 2</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна двум параллельным прямым плоскости \(\alpha\).</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 3</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна одной прямой плоскости \(\alpha\).</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 4</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна каждой прямой плоскости \(\alpha\).</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 5</div>
+  <div class="card-question">В кубе \(ABCDA_1B_1C_1D_1\) прямая \(AA_1\) перпендикулярна рёбрам \(AB\) и \(AD\). Перпендикулярна ли \(AA_1\) плоскости \((ABCD)\)?</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 6</div>
+  <div class="card-question">В параллелепипеде \(ABCDA_1B_1C_1D_1\) прямая \(l\) перпендикулярна рёбрам \(AB\) и \(CD\). Перпендикулярна ли \(l\) плоскости \((ABC)\)?</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 7</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна двум пересекающимся прямым плоскости \(\alpha\), но одна из них не лежит в \(\alpha\).</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 8</div>
+  <div class="card-question">Прямая \(l\) параллельна прямой \(m\), а \(m \perp \alpha\). Перпендикулярна ли \(l\) плоскости \(\alpha\)?</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 9</div>
+  <div class="card-question">Прямые \(a\) и \(b\) перпендикулярны плоскости \(\alpha\). Параллельны ли они?</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 10</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна диагонали \(AC\) квадрата \(ABCD\), лежащего в плоскости \(\alpha\). Перпендикулярна ли \(l\) плоскости \(\alpha\)?</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 11</div>
+  <div class="card-question">В правильной треугольной пирамиде \(DABC\) точка \(M\) — середина \(BC\). Известно, что \(BC \perp AM\) и \(BC \perp DM\). Перпендикулярна ли \(BC\) плоскости \((ADM)\)?</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="card">
+  <div class="card-number">Карточка 12</div>
+  <div class="card-question">Прямая \(l\) перпендикулярна двум пересекающимся прямым плоскости \(\alpha\), но не пересекает \(\alpha\).</div>
+  <div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div>
+</div>
+
+<div class="page-break"></div>
+<h1>Ключ и пояснения (для преподавателя)</h1>
+
+<table class="key-table">
+  <thead>
+    <tr><th>№</th><th>Ответ</th><th>Пояснение</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td><strong>Да</strong></td><td>Признак (теорема 2) выполнен: две пересекающиеся прямые лежат в \(\alpha\), \(l\) перпендикулярна обеим.</td></tr>
+    <tr><td>2</td><td><strong>Недостаточно данных</strong></td><td>Прямые параллельны — признак не работает. \(l\) может быть наклонена к \(\alpha\).</td></tr>
+    <tr><td>3</td><td><strong>Недостаточно данных</strong></td><td>Одной прямой недостаточно; возможны разные положения \(l\).</td></tr>
+    <tr><td>4</td><td><strong>Да</strong></td><td>Это определение прямой, перпендикулярной плоскости.</td></tr>
+    <tr><td>5</td><td><strong>Да</strong></td><td>\(AB\) и \(AD\) пересекаются в \(A\) и лежат в \((ABCD)\); признак выполнен.</td></tr>
+    <tr><td>6</td><td><strong>Недостаточно данных</strong></td><td>\(AB \parallel CD\), признак не работает; нужна ещё одна пересекающаяся прямая, например \(AD\).</td></tr>
+    <tr><td>7</td><td><strong>Нет</strong></td><td>Признак требует, чтобы <strong>обе</strong> прямые лежали в \(\alpha\).</td></tr>
+    <tr><td>8</td><td><strong>Да</strong></td><td>По теореме 1 (обратное утверждение): \(a \parallel b\), \(a \perp \alpha\) \(\Rightarrow\) \(b \perp \alpha\).</td></tr>
+    <tr><td>9</td><td><strong>Да</strong></td><td>Теорема 1: две прямые, перпендикулярные одной плоскости, параллельны.</td></tr>
+    <tr><td>10</td><td><strong>Недостаточно данных</strong></td><td>Одной диагонали недостаточно; нужны две пересекающиеся прямые плоскости \(\alpha\).</td></tr>
+    <tr><td>11</td><td><strong>Да</strong></td><td>\(BC \perp AM\) и \(BC \perp DM\); \(AM\) и \(DM\) пересекаются в \(M\) и лежат в \((ADM)\) — признак выполнен.</td></tr>
+    <tr><td>12</td><td><strong>Нет</strong></td><td>Прямая, перпендикулярная плоскости, обязана её пересекать (см. определение и рис. 1).</td></tr>
+  </tbody>
+</table>
+
+<h2>Методические рекомендации</h2>
+<p><strong>Организация работы:</strong> карточки печатаются на плотной бумаге, ламинируются, разрезаются. Работа в парах: один читает условие, второй отвечает, затем проверяют по ключу. Фронтальный опрос: преподаватель показывает карточку, учащиеся поднимают сигнальные карточки «Да / Нет / Недостаточно данных».</p>
+<p><strong>Время:</strong> 10–15 минут на все 12 карточек (или 5–7 минут на выборочные 6–8).</p>
+<p><strong>Типичные ошибки, которые выявляют карточки:</strong> карточки 2 и 6 — применение признака к параллельным прямым (главная ловушка темы); карточки 3 и 10 — «одной прямой недостаточно»; карточка 7 — забывают условие «прямые лежат в плоскости»; карточка 12 — забывают, что перпендикулярная прямая обязательно пересекает плоскость.</p>
+<p><strong>Связь с профессиональной практикой:</strong> карточка 5 — вертикальность стойки станка относительно плиты; карточка 9 — две колонны, установленные перпендикулярно фундаменту, параллельны друг другу; карточка 11 — крепление откоса (элемента жёсткости) в пирамидальной конструкции.</p>
+
+</body>
+</html>

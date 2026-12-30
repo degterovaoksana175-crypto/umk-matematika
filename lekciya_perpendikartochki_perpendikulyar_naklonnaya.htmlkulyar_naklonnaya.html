@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Карточки-тренажёр «Перпендикуляр, наклонная, проекция: верно ли?»</title>
+<script>
+MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  @page { size: A4; margin: 13mm 13mm 15mm 15mm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 11pt; line-height: 1.2; color: #000; max-width: 182mm; margin: 0 auto; padding: 0; }
+  h1 { font-size: 14pt; text-align: center; margin: 0 0 3mm 0; text-transform: uppercase; }
+  h2 { font-size: 12.5pt; margin: 4mm 0 1.5mm 0; border-bottom: 1px solid #000; padding-bottom: 0.5mm; }
+  p { margin: 0 0 1.5mm 0; text-align: justify; }
+  .card { border: 1.5px solid #000; padding: 3.5mm; margin: 4mm 0; page-break-inside: avoid; break-inside: avoid; }
+  .card-number { font-weight: bold; font-size: 11.5pt; margin-bottom: 2mm; }
+  .card-question { font-size: 11pt; margin-bottom: 2mm; }
+  .card-options { font-size: 10.5pt; margin-bottom: 1.5mm; }
+  .card-options span { display: inline-block; margin-right: 6mm; }
+  .key-table { width: 100%; border-collapse: collapse; font-size: 10.5pt; margin-top: 2mm; }
+  .key-table th, .key-table td { border: 1px solid #000; padding: 1.5mm 2mm; vertical-align: top; }
+  .key-table th { background: #eee; text-align: center; }
+  .page-break { page-break-before: always; break-before: page; }
+  .no-print { text-align: center; margin: 4mm 0; font-size: 11pt; }
+  @media print { .no-print { display: none; } body { padding: 0; max-width: none; } }
+</style>
+</head>
+<body>
+
+<div class="no-print"><button onclick="window.print()">🖨 Печать</button></div>
+
+<h1>Карточки-тренажёр «Перпендикуляр, наклонная, проекция: верно ли?»</h1>
+
+<p><strong>Инструкция.</strong> Прочитайте условие. Выберите один из трёх ответов: <strong>Да</strong> — утверждение верно; <strong>Нет</strong> — неверно; <strong>Недостаточно данных</strong> — возможны оба случая. Помните: перпендикуляр, наклонная и её проекция образуют прямоугольный треугольник.</p>
+
+<div class="card"><div class="card-number">Карточка 1</div><div class="card-question">Перпендикуляр, проведённый из точки к плоскости, короче любой наклонной, проведённой из этой же точки к этой плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 2</div><div class="card-question">Если две наклонные, проведённые из одной точки к плоскости, равны, то равны и их проекции.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 3</div><div class="card-question">Если проекция одной наклонной больше проекции другой, то и сама наклонная больше.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 4</div><div class="card-question">Чем длиннее наклонная, тем меньше её проекция.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 5</div><div class="card-question">Перпендикуляр, наклонная и проекция наклонной образуют прямоугольный треугольник, в котором наклонная — гипотенуза.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 6</div><div class="card-question">Наклонная равна 15 см, перпендикуляр равен 9 см. Проекция наклонной равна 12 см.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 7</div><div class="card-question">Угол между наклонной и плоскостью — это угол между наклонной и перпендикуляром к плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 8</div><div class="card-question">Из одной точки к плоскости проведены две наклонные: 13 см и 15 см. Их проекции могут быть равны.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 9</div><div class="card-question">Расстояние от точки до плоскости — это длина любой наклонной, проведённой из этой точки к плоскости.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 10</div><div class="card-question">Наклонная 8 см образует с плоскостью угол \(60^\circ\). Расстояние от конца наклонной до плоскости равно \(4\sqrt{3}\) см.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 11</div><div class="card-question">Если перпендикуляр равен 12 см, а проекции двух наклонных равны 5 см и 9 см, то наклонные равны 13 см и 15 см.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+<div class="card"><div class="card-number">Карточка 12</div><div class="card-question">Две наклонные из одной точки к плоскости имеют равные проекции. Значит, они образуют с плоскостью равные углы.</div><div class="card-options"><span>☐ Да</span><span>☐ Нет</span><span>☐ Недостаточно данных</span></div></div>
+
+<div class="page-break"></div>
+<h1>Ключ и пояснения (для преподавателя)</h1>
+<table class="key-table">
+<thead><tr><th>№</th><th>Ответ</th><th>Пояснение</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Да</strong></td><td>В прямоугольном треугольнике перпендикуляр — катет, наклонная — гипотенуза.</td></tr>
+<tr><td>2</td><td><strong>Да</strong></td><td>Равные наклонные имеют равные проекции.</td></tr>
+<tr><td>3</td><td><strong>Да</strong></td><td>Большая наклонная имеет большую проекцию.</td></tr>
+<tr><td>4</td><td><strong>Нет</strong></td><td>Наоборот: большая наклонная имеет большую проекцию.</td></tr>
+<tr><td>5</td><td><strong>Да</strong></td><td>Прямой угол — между перпендикуляром и проекцией; наклонная — гипотенуза.</td></tr>
+<tr><td>6</td><td><strong>Да</strong></td><td>\(\sqrt{15^2 - 9^2} = 12\) см.</td></tr>
+<tr><td>7</td><td><strong>Нет</strong></td><td>Угол между наклонной и плоскостью — угол между наклонной и её проекцией.</td></tr>
+<tr><td>8</td><td><strong>Нет</strong></td><td>При общем перпендикуляре равные проекции дают равные наклонные; 13 ≠ 15.</td></tr>
+<tr><td>9</td><td><strong>Нет</strong></td><td>Расстояние — длина перпендикуляра, а не любой наклонной.</td></tr>
+<tr><td>10</td><td><strong>Да</strong></td><td>\(8 \cdot \sin 60^\circ = 4\sqrt{3}\) см.</td></tr>
+<tr><td>11</td><td><strong>Да</strong></td><td>\(\sqrt{12^2 + 5^2} = 13\), \(\sqrt{12^2 + 9^2} = 15\).</td></tr>
+<tr><td>12</td><td><strong>Да</strong></td><td>Равные проекции → равные наклонные → равные углы с плоскостью.</td></tr>
+</tbody>
+</table>
+<h2>Методические рекомендации</h2>
+<p><strong>Организация:</strong> карточки печатаются, ламинируются, разрезаются; работа в парах или фронтальный опрос с сигнальными карточками.</p>
+<p><strong>Время:</strong> 10–15 минут на все 12 карточек.</p>
+<p><strong>Типичные ошибки:</strong> карточка 4 — путают зависимость «наклонная — проекция»; карточка 7 — путают угол с плоскостью и угол с перпендикуляром; карточка 9 — путают расстояние с длиной наклонной; карточка 8 — забывают, что при общем перпендикуляре равные проекции дают равные наклонные.</p>
+</body>
+</html>

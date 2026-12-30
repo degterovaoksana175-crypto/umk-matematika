@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Практикум. Расстояние от точки до плоскости. Расстояние между параллельными плоскостями. Расстояние между параллельными прямой и плоскостью</title>
+<script>
+MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  @page { size: A4; margin: 13mm 13mm 15mm 15mm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 11pt; line-height: 1.2; color: #000; max-width: 182mm; margin: 0 auto; padding: 0; }
+  h1 { font-size: 14pt; text-align: center; margin: 0 0 3mm 0; text-transform: uppercase; }
+  h2 { font-size: 12.5pt; margin: 4mm 0 1.5mm 0; border-bottom: 1px solid #000; padding-bottom: 0.5mm; }
+  h3 { font-size: 11.5pt; margin: 3mm 0 1mm 0; }
+  p { margin: 0 0 1.5mm 0; text-align: justify; }
+  .task { margin-bottom: 3mm; page-break-inside: avoid; border-left: 3px solid #000; padding-left: 3mm; }
+  .task-title { font-weight: bold; }
+  .solution { margin-top: 1.5mm; padding: 1.5mm 3mm; background: #f5f5f5; font-size: 10.5pt; }
+  .answer { font-weight: bold; }
+  .note { border: 1px solid #000; padding: 2mm; margin: 2.5mm 0; background: #f9f9f9; font-size: 10.5pt; }
+  .page-break { page-break-before: always; break-before: page; }
+  .no-print { text-align: center; margin: 4mm 0; font-size: 11pt; }
+  @media print { .no-print { display: none; } body { padding: 0; max-width: none; } }
+</style>
+</head>
+<body>
+
+<div class="no-print"><button onclick="window.print()">🖨 Печать</button></div>
+
+<h1>Практикум. Расстояния в пространстве</h1>
+<div class="note"><strong>Цель практикума.</strong> Закрепить умения находить расстояние от точки до плоскости, между параллельными плоскостями, между параллельными прямой и плоскостью; применять свойства параллельных плоскостей и прямой; решать задачи с использованием прямоугольного треугольника «перпендикуляр — наклонная — проекция» и формулы объёма тетраэдра.</div>
+
+<h2>Задачи для самостоятельного решения</h2>
+<h3>Уровень 1 (базовый)</h3>
+<div class="task"><div class="task-title">Задача 1.</div><p>Из точки \(A\) к плоскости \(\alpha\) проведены перпендикуляр \(AH = 9\) см и наклонная \(AB = 15\) см. Найдите проекцию наклонной.</p></div>
+<div class="task"><div class="task-title">Задача 2.</div><p>Наклонная \(AB\) длиной 10 см образует с плоскостью угол \(30^\circ\). Найдите расстояние от точки \(A\) до плоскости.</p></div>
+<div class="task"><div class="task-title">Задача 3.</div><p>Расстояние между параллельными плоскостями \(\alpha\) и \(\beta\) равно 8 см. Точка \(A\) лежит в плоскости \(\alpha\). Найдите расстояние от точки \(A\) до плоскости \(\beta\).</p></div>
+
+<h3>Уровень 2 (применение свойств)</h3>
+<div class="task"><div class="task-title">Задача 4.</div><p>Между двумя параллельными плоскостями заключён отрезок длиной 10 м. Расстояние между плоскостями равно 8 м. Найдите проекцию отрезка на каждую плоскость.</p></div>
+<div class="task"><div class="task-title">Задача 5.</div><p>Прямая \(l\) параллельна плоскости \(\alpha\). Расстояние от точки \(A \in l\) до плоскости \(\alpha\) равно 6 см. Найдите расстояние от другой точки \(B \in l\) до плоскости \(\alpha\).</p></div>
+<div class="task"><div class="task-title">Задача 6.</div><p>Прямая \(l\) параллельна плоскости \(\alpha\), расстояние между ними равно 5 см. Через прямую \(l\) проведена плоскость \(\beta \parallel \alpha\). Найдите расстояние между плоскостями \(\alpha\) и \(\beta\).</p></div>
+
+<h3>Уровень 3 (углы и вычисления)</h3>
+<div class="task"><div class="task-title">Задача 7.</div><p>Наклонная \(AC\) длиной 24 см образует с плоскостью угол \(60^\circ\). Найдите расстояние от точки \(C\) до плоскости.</p></div>
+<div class="task"><div class="task-title">Задача 8.</div><p>Перпендикуляр к плоскости равен 12 см. Из его основания проведена наклонная под углом \(45^\circ\) к плоскости. Найдите длину наклонной и её проекцию.</p></div>
+<div class="task"><div class="task-title">Задача 9.</div><p>Из точки \(A\) к плоскости \(\alpha\) проведены перпендикуляр \(AH = 12\) см и две наклонные \(AB\) и \(AC\). Проекции наклонных равны 5 см и 9 см. Найдите длины наклонных и сравните их.</p></div>
+
+<h3>Уровень 4 (повышенный)</h3>
+<div class="task"><div class="task-title">Задача 10.</div><p>В прямоугольном параллелепипеде \(ABCDA_1B_1C_1D_1\) измерения равны \(AB = 3\), \(AD = 4\), \(AA_1 = 12\). Найдите расстояние от точки \(A\) до плоскости \(A_1BD\).</p></div>
+<div class="task"><div class="task-title">Задача 11.</div><p>В кубе \(ABCDA_1B_1C_1D_1\) с ребром \(a\) найдите расстояние между плоскостями \(AB_1D_1\) и \(C_1BD\).</p></div>
+<div class="task"><div class="task-title">Задача 12.</div><p>В правильной треугольной пирамиде \(DABC\) все рёбра равны \(a\). Найдите расстояние от прямой \(BC\) до плоскости \(ADM\), где \(M\) — середина \(BC\).</p></div>
+
+<div class="page-break"></div>
+<h1>Эталоны решений и ответы (для преподавателя)</h1>
+
+<div class="task"><div class="task-title">Задача 1.</div><div class="solution">\(HB = \sqrt{15^2 - 9^2} = 12\) см. <span class="answer">Ответ: 12 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 2.</div><div class="solution">\(AH = 10 \cdot \sin 30^\circ = 5\) см. <span class="answer">Ответ: 5 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 3.</div><div class="solution">Расстояние от любой точки одной из параллельных плоскостей до другой равно расстоянию между плоскостями. <span class="answer">Ответ: 8 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 4.</div><div class="solution">\(\sqrt{10^2 - 8^2} = 6\) м. <span class="answer">Ответ: 6 м.</span></div></div>
+<div class="task"><div class="task-title">Задача 5.</div><div class="solution">Все точки прямой \(l \parallel \alpha\) равноудалены от \(\alpha\). <span class="answer">Ответ: 6 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 6.</div><div class="solution">Расстояние между \(\alpha\) и \(\beta\) равно расстоянию от любой точки \(l\) до \(\alpha\). <span class="answer">Ответ: 5 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 7.</div><div class="solution">\(CO = 24 \cdot \sin 60^\circ = 12\sqrt{3}\) см. <span class="answer">Ответ: \(12\sqrt{3}\) см.</span></div></div>
+<div class="task"><div class="task-title">Задача 8.</div><div class="solution">Наклонная: \(l = \frac{12}{\sin 45^\circ} = 12\sqrt{2}\) см; проекция: \(p = 12\) см. <span class="answer">Ответ: \(12\sqrt{2}\) см; 12 см.</span></div></div>
+<div class="task"><div class="task-title">Задача 9.</div><div class="solution">\(AB = 13\) см; \(AC = 15\) см; \(AC > AB\). <span class="answer">Ответ: 13 см и 15 см; вторая наклонная больше.</span></div></div>
+<div class="task"><div class="task-title">Задача 10.</div><div class="solution">Объём тетраэдра \(V = 24\). \(S\) — по формуле Герона; \(h = \frac{3V}{S}\). <span class="answer">Ответ: \(h = \frac{72}{S_{A_1BD}}\).</span></div></div>
+<div class="task"><div class="task-title">Задача 11.</div><div class="solution">Плоскости параллельны; диагональ куба \(AC_1 = a\sqrt{3}\) делится ими на три равные части. <span class="answer">Ответ: \(\frac{a\sqrt{3}}{3}\).</span></div></div>
+<div class="task"><div class="task-title">Задача 12.</div><div class="solution">\(BC \perp (ADM)\), значит, прямая \(BC\) перпендикулярна плоскости \(ADM\), а не параллельна ей. <span class="answer">Ответ: понятие расстояния между параллельными прямой и плоскостью не определяется.</span></div></div>
+
+<h2>Методические рекомендации</h2>
+<p><strong>Организация:</strong> 2 академических часа. Задачи 1–6 — базовый уровень (у доски), 7–9 — средний (самостоятельно с проверкой), 10–12 — повышенный (разбор у доски или индивидуальные задания).</p>
+<p><strong>Типичные ошибки:</strong> путают расстояние с длиной наклонной; считают расстояние между плоскостями длиной любого отрезка; применяют понятие расстояния к пересекающимся прямой и плоскости; в задаче 10 забывают, что высота тетраэдра — искомое расстояние.</p>
+
+</body>
+</html>
